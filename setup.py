@@ -48,10 +48,10 @@ else:
 
 
 setup(
-    name='egl_probe',
-    version='1.0.1',
+    name='hf_egl_probe',
+    version='1.0.2',
     author='Stanford University',
-    url='https://github.com/StanfordVL/egl_probe',
+    url='https://github.com/huggingface/egl_probe',
     zip_safe=False,
     packages=find_packages(),
     install_requires=[],
